@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>landview: Über das Projekt</title><meta name="description" content="Was landview und landview-sionna sind und wie sie aufgebaut sind">
+<meta property="og:title" content="landview: Über das Projekt"><meta property="og:description" content="Was landview und landview-sionna sind und wie sie aufgebaut sind"><meta property="og:image" content="../media/hero.jpg">
+<link rel="alternate" hreflang="ko" href="../about.html"><link rel="alternate" hreflang="en" href="../en/about.html"><link rel="alternate" hreflang="de" href="../de/about.html"><link rel="alternate" hreflang="ja" href="../ja/about.html"><link rel="alternate" hreflang="zh-Hans" href="../zh/about.html"><link rel="alternate" hreflang="es" href="../es/about.html"><link rel="alternate" hreflang="x-default" href="../about.html">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../assets/intro.css">
+<script>(function(){var L='de',S=["ko","en","de","ja","zh","es"];try{var s=localStorage.getItem('landview:lang');if(!s&&L==='ko'){var n=navigator.languages||[navigator.language||''];for(var i=0;i<n.length&&!s;i++){var c=String(n[i]).toLowerCase().split('-')[0];if(S.indexOf(c)>=0)s=c}if(!s&&!/^ko/i.test(n[0]||''))s='en'}if(s&&s!==L&&S.indexOf(s)>=0)location.replace('../'+(s==='ko'?'':s+'/')+'about.html'+location.hash)}catch(e){}})();try{const t=localStorage.getItem('landview:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 24V14l5-3v13zM14.5 24V9l4.5-2.6V24zM20.5 24v-9l4 2.3V24z" fill="currentColor"/></svg>landview</a><nav class="links"><a href="landview.html">landview</a><a href="sionna.html">landview-sionna</a><a href="about.html" class="on">Über das Projekt</a></nav>
+<div class="end"><details class="lp"><summary aria-label="Sprache" title="Sprache"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Deutsch</span></summary><div class="lpm"><a href="../about.html" data-l="ko">한국어</a><a href="../en/about.html" data-l="en">English</a><a href="../de/about.html" data-l="de" class="on">Deutsch</a><a href="../ja/about.html" data-l="ja">日本語</a><a href="../zh/about.html" data-l="zh">简体中文</a><a href="../es/about.html" data-l="es">Español</a></div></details><button id="theme" class="iconbtn" aria-label="Design" data-label="Design" data-hint="zum Wechseln klicken" data-names="System|Hell|Dunkel"></button><a class="btn sm" href="https://github.com/landview-twin"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div></div></header>
+
+<main class="wrap"><article class="doc" style="margin:0 auto">
+<span class="label">Über das Projekt</span>
+<h1 style="margin-top:14px">Was ist landview?</h1>
+<p class="desc">Eine glaubwürdige virtuelle Stadt, gebaut aus den Daten eines echten Viertels.</p>
+
+<h2>Was es macht</h2>
+<p>landview zeigt 41,7 km² der Seouler Bezirke Seodaemun-gu und Mapo-gu in Echtzeit-3D. Ziel ist nicht, die Wirklichkeit exakt zu kopieren, sondern aus echten Daten eine überzeugende Stadt zu bauen: Was falsch aussieht, fällt weg, auch wenn es in den Daten steht, und Lücken werden mit dem gefüllt, was im Viertel üblich ist.</p>
+<p>Durch die Stadt bewegen sich Menschen und Autos. Menschen gehen mit einem zur Uhrzeit passenden Tagesplan, Autos halten Spur und Ampel ein. Die zweite Aufgabe von landview: diese Stadt und ihre Bewegung an andere Simulationen übergeben und deren Ergebnisse zeichnen.</p>
+
+<h2>Wie es gebaut wird</h2>
+<table>
+<tr><th>Schritt</th><th>Was passiert</th></tr>
+<tr><td>Daten</td><td>Straßen, Geschäfte und Namen aus OpenStreetMap; das Gebäuderegister (Geschosse, Nutzung, Bauweise, Baujahr) von VWorld; offene Höhendaten</td></tr>
+<tr><td>Straßen zuerst</td><td>Die Straßenlinien der Karte sind nur ein Entwurf. Ein Straßennetz auf Spurebene mit Kreuzungen, Zebrastreifen und Ampeln wird nach Regeln neu aufgebaut, die Gebäude kommen außerhalb davon</td></tr>
+<tr><td>Gebäude</td><td>Geschosse, Fensterachsen, Dächer, Läden im Erdgeschoss und Schilder entstehen nach Regeln aus Grundriss und Geschosszahl</td></tr>
+<tr><td>Backen</td><td>Beim Build wird alles bis zu Meshes in 512-m-Kacheln × Ebenen gebacken; die Ansicht lädt und verwirft nur die Umgebung der Kamera</td></tr>
+<tr><td>Rendern</td><td>WebGPU im Browser (three.js): Schatten, indirektes Licht, Spiegelungen, Wetter und Jahreszeiten, nächtliche Lichter</td></tr>
+<tr><td>Bewegung</td><td>Menschen, Autos und Züge werden in einem Worker simuliert; die Ansicht zeichnet nur, was sie erhält</td></tr>
+</table>
+<p>Fragen wie „Was ist gerade wo, hat dieser Laden offen, wer sitzt in dem Bus?“ werden an genau einer Stelle beantwortet; Bild und Ton geben diese Antwort nur wieder. So bleibt alles Sichtbare stimmig, und was an eine externe Simulation geht, passt zur Ansicht.</p>
+
+<h2>Externe Simulationen anbinden</h2>
+<p>landview spricht mit externen Simulationen über WebSocket.</p>
+<ul>
+<li>landview → Adapter: eine Szenendatei (glTF, nach Mesh-Art gruppiert, mit der Angabe „woraus gebaut“) und Bewegung (Blickmitte, Positionen und Geschwindigkeiten von Menschen und Autos)</li>
+<li>Adapter → landview: Ergebnisebenen (LVX: Flächen, Linien, Punkte) sowie Einstellungen, Namen und Legenden</li>
+</ul>
+<p>Materialwerte für die Berechnung und die Zuordnung zu Standardmaterialien liegen beim Adapter, weil jeder Simulator eigene Material-IDs und Modelle hat. landview-sionna ist der erste Adapter und bindet NVIDIA Sionna RT an; andere Simulatoren lassen sich auf dieselbe Weise anschließen.</p>
+
+<h2>Voraussetzungen</h2>
+<ul>
+<li>Ein Browser mit WebGPU (etwa Chrome) und eine Grafikkarte</li>
+<li>Für den KI-Assistenten: <a href="https://ollama.com">Ollama</a> auf demselben Rechner und ein Modell mit Tool-Calling</li>
+<li>Für landview-sionna: Python und eine GPU für Sionna RT (NVIDIA unter Linux, Metal auf dem Mac)</li>
+</ul>
+
+<h2>Repositorys</h2>
+<p>Beide Repositorys sind derzeit privat. Wenn Sie zusammenarbeiten oder sie für die Forschung nutzen möchten, melden Sie sich bitte über die <a href="https://github.com/landview-twin">GitHub-Organisation</a>.</p>
+
+<h2>Daten und Lizenzen</h2>
+<ul>
+<li>Karten: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (<a href="https://opendatacommons.org/licenses/odbl/">ODbL</a>); Gebäudeinformationen und Vektorkarten von <a href="https://www.vworld.kr">VWorld</a> (Ministerium für Land, Infrastruktur und Verkehr, Korea)</li>
+<li>Höhen: <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen Terrain Tiles</a> (AWS Open Data)</li>
+<li>Materialien, Modelle, Klänge und Musik: CC0-Assets von <a href="https://ambientcg.com">ambientCG</a>, <a href="https://polyhaven.com">Poly Haven</a>, <a href="https://bigsoundbank.com">BigSoundBank</a>, <a href="https://kenney.nl">Kenney</a>, <a href="https://opengameart.org">OpenGameArt</a></li>
+<li>Schriften der Schilder: Schriften unter der SIL OFL 1.1</li>
+<li>Gesprächston: synthetische Sprache (<a href="https://github.com/QwenLM/Qwen3-TTS">Qwen3-TTS</a>)</li>
+<li>Laden- und Gebäudenamen auf Schildern stammen nur aus Kartendaten; erfundene verwenden nie echte Marken</li>
+</ul>
+</article></main>
+<footer><div class="wrap"><span>Karte © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Gebäude <a href="https://www.vworld.kr">VWorld</a> · Die Videos sind ungeschnittene Bildschirmaufnahmen</span><span class="fl"><a href="about.html">Über das Projekt</a><a href="https://github.com/landview-twin">GitHub-Organisation</a></span></div></footer>
+<script src="../assets/intro.js"></script></body></html>

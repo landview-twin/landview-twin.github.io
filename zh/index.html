@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>landview：用实时 3D 呈现真实街区</title><meta name="description" content="以真实数据构建首尔西大门区与麻浦区 41.7 平方公里的实时 3D 画面，人和车在其中度过各自的一天。可在其上接入 Sionna RT 等外部仿真。">
+<meta property="og:title" content="landview：用实时 3D 呈现真实街区"><meta property="og:description" content="以真实数据构建首尔西大门区与麻浦区 41.7 平方公里的实时 3D 画面，人和车在其中度过各自的一天。可在其上接入 Sionna RT 等外部仿真。"><meta property="og:image" content="../media/hero.jpg">
+<link rel="alternate" hreflang="ko" href="../index.html"><link rel="alternate" hreflang="en" href="../en/index.html"><link rel="alternate" hreflang="de" href="../de/index.html"><link rel="alternate" hreflang="ja" href="../ja/index.html"><link rel="alternate" hreflang="zh-Hans" href="../zh/index.html"><link rel="alternate" hreflang="es" href="../es/index.html"><link rel="alternate" hreflang="x-default" href="../index.html">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../assets/intro.css">
+<script>(function(){var L='zh',S=["ko","en","de","ja","zh","es"];try{var s=localStorage.getItem('landview:lang');if(!s&&L==='ko'){var n=navigator.languages||[navigator.language||''];for(var i=0;i<n.length&&!s;i++){var c=String(n[i]).toLowerCase().split('-')[0];if(S.indexOf(c)>=0)s=c}if(!s&&!/^ko/i.test(n[0]||''))s='en'}if(s&&s!==L&&S.indexOf(s)>=0)location.replace('../'+(s==='ko'?'':s+'/')+'index.html'+location.hash)}catch(e){}})();try{const t=localStorage.getItem('landview:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 24V14l5-3v13zM14.5 24V9l4.5-2.6V24zM20.5 24v-9l4 2.3V24z" fill="currentColor"/></svg>landview</a><nav class="links"><a href="landview.html">landview</a><a href="sionna.html">landview-sionna</a><a href="about.html">项目介绍</a></nav>
+<div class="end"><details class="lp"><summary aria-label="语言" title="语言"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>简体中文</span></summary><div class="lpm"><a href="../index.html" data-l="ko">한국어</a><a href="../en/index.html" data-l="en">English</a><a href="../de/index.html" data-l="de">Deutsch</a><a href="../ja/index.html" data-l="ja">日本語</a><a href="../zh/index.html" data-l="zh" class="on">简体中文</a><a href="../es/index.html" data-l="es">Español</a></div></details><button id="theme" class="iconbtn" aria-label="主题" data-label="主题" data-hint="点击切换" data-names="跟随系统|浅色|深色"></button><a class="btn sm" href="https://github.com/landview-twin"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div></div></header>
+
+<main class="wrap">
+<section class="hero">
+<span class="label">landview-twin</span>
+<h1 style="margin-top:18px">真实的街区<br><span class="soft">实时 3D 呈现</span></h1>
+<p class="sub">依据开放地图和建筑物台账构建的首尔西大门区与麻浦区。街上的人和车度过各自的一天，无线电波传播等外部仿真的结果直接绘制在城市之上。</p>
+<div class="facts"><span>首尔 <b>41.7 km²</b></span><span><b>4.8 万余</b>栋建筑</span><span>浏览器中的 <b>WebGPU</b></span></div>
+<div class="cta"><a class="btn primary" href="landview.html">浏览 landview</a><a class="btn" href="sionna.html">landview-sionna</a></div>
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span>mapo3d.html</span></div><video muted loop playsinline preload="none" poster="../media/hero.jpg" data-src="../media/hero.mp4"></video></div>
+</section>
+
+<section class="band">
+<div class="head"><div><span class="label">代码仓库</span><h2>一个画面，多种仿真</h2><p class="lead">landview 提供城市与动态，适配器负责其上的仿真计算。</p></div><a class="more" href="about.html">项目介绍 →</a></div>
+<div class="cards">
+<a class="card" href="landview.html"><span class="label">画面</span><h3>landview</h3><p>可以俯瞰、步行和驾车穿行真实街区的实时 3D 画面。</p><ul><li>流畅无卡顿的镜头移动</li><li>每个人都有自己的情景，车辆遵守车道与信号</li><li>散步路线、咖啡馆、第一人称步行与驾驶</li><li>基于 Ollama、可用语言操控的 AI 助手</li></ul><span class="go">功能与视频 →</span></a>
+<a class="card" href="sionna.html"><span class="label teal">外部仿真</span><h3>landview-sionna</h3><p>将 NVIDIA Sionna RT 接入 landview 的电波传播适配器。</p><ul><li>基站与覆盖图、盲区、小区边界</li><li>跟随行人和行驶车辆的信号</li><li>经车辆反射的传播路径</li><li>用语言部署基站</li></ul><span class="go">功能与视频 →</span></a>
+</div>
+</section>
+
+<section class="band">
+<span class="label ochre">架构</span><h2>在同一座城市上运行多种仿真</h2>
+<p class="lead">landview 以固定格式输出世界与动态，并绘制返回的结果图层。每种仿真器配一个适配器，便可在同一座城市上运行不同的仿真。</p>
+<div class="flow">
+<div class="box"><b>landview</b><span>绘制城市，驱动人与车</span></div>
+<div class="arr"><span>世界：场景文件（glTF）<br>动态：视点中心、人与车</span><i>→</i><i>←</i><span>结果：图层包（LVX）<br>控制：面板设置与操作</span></div>
+<div class="box"><b>适配器</b><span>Python，基于 landview-ext 连接仿真与画面</span></div>
+<div class="arr"><i>⇄</i></div>
+<div class="box"><b>仿真器</b><span>Sionna RT 及其他仿真</span></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>地图 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · 建筑 <a href="https://www.vworld.kr">VWorld</a> · 视频均为未经剪辑的屏幕录制</span><span class="fl"><a href="about.html">项目介绍</a><a href="https://github.com/landview-twin">GitHub 组织</a></span></div></footer>
+<script src="../assets/intro.js"></script></body></html>

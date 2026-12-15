@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>landview：紹介</title><meta name="description" content="landview と landview-sionna とは何か、どう組み立てられているか">
+<meta property="og:title" content="landview：紹介"><meta property="og:description" content="landview と landview-sionna とは何か、どう組み立てられているか"><meta property="og:image" content="../media/hero.jpg">
+<link rel="alternate" hreflang="ko" href="../about.html"><link rel="alternate" hreflang="en" href="../en/about.html"><link rel="alternate" hreflang="de" href="../de/about.html"><link rel="alternate" hreflang="ja" href="../ja/about.html"><link rel="alternate" hreflang="zh-Hans" href="../zh/about.html"><link rel="alternate" hreflang="es" href="../es/about.html"><link rel="alternate" hreflang="x-default" href="../about.html">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../assets/intro.css">
+<script>(function(){var L='ja',S=["ko","en","de","ja","zh","es"];try{var s=localStorage.getItem('landview:lang');if(!s&&L==='ko'){var n=navigator.languages||[navigator.language||''];for(var i=0;i<n.length&&!s;i++){var c=String(n[i]).toLowerCase().split('-')[0];if(S.indexOf(c)>=0)s=c}if(!s&&!/^ko/i.test(n[0]||''))s='en'}if(s&&s!==L&&S.indexOf(s)>=0)location.replace('../'+(s==='ko'?'':s+'/')+'about.html'+location.hash)}catch(e){}})();try{const t=localStorage.getItem('landview:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 24V14l5-3v13zM14.5 24V9l4.5-2.6V24zM20.5 24v-9l4 2.3V24z" fill="currentColor"/></svg>landview</a><nav class="links"><a href="landview.html">landview</a><a href="sionna.html">landview-sionna</a><a href="about.html" class="on">紹介</a></nav>
+<div class="end"><details class="lp"><summary aria-label="言語" title="言語"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>日本語</span></summary><div class="lpm"><a href="../about.html" data-l="ko">한국어</a><a href="../en/about.html" data-l="en">English</a><a href="../de/about.html" data-l="de">Deutsch</a><a href="../ja/about.html" data-l="ja" class="on">日本語</a><a href="../zh/about.html" data-l="zh">简体中文</a><a href="../es/about.html" data-l="es">Español</a></div></details><button id="theme" class="iconbtn" aria-label="テーマ" data-label="テーマ" data-hint="クリックで切り替え" data-names="システム|ライト|ダーク"></button><a class="btn sm" href="https://github.com/landview-twin"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div></div></header>
+
+<main class="wrap"><article class="doc" style="margin:0 auto">
+<span class="label">紹介</span>
+<h1 style="margin-top:14px">landview とは</h1>
+<p class="desc">実在の街のデータから組み立てた、もっともらしい仮想都市です。</p>
+
+<h2>何をつくるのか</h2>
+<p>landview はソウルの西大門区・麻浦区 41.7km² をリアルタイム3Dで描く画面です。目指すのは現実をそのまま写すことではなく、現実のデータからもっともらしい街を組み立てることです。データにあっても不自然なものは外し、ないものは街によくあるもので埋めます。</p>
+<p>街の上では人と車が動きます。人は時間帯に合った一日の予定をもって歩き、車は車線と信号を守ります。この街と動きをほかの計算に渡し、結果を受け取って描くのが landview のもうひとつの使い道です。</p>
+
+<h2>どう組み立てるか</h2>
+<table>
+<tr><th>段階</th><th>すること</th></tr>
+<tr><td>データ</td><td>OpenStreetMap の道路・店・名前、VWorld の建築物台帳（階数・用途・構造・竣工年）、公開標高データ</td></tr>
+<tr><td>道路が先</td><td>地図の道路線は下書きとしてだけ使い、車線単位の道路網と交差点・横断歩道・信号をルールで組み直してから、その外側に建物を置く</td></tr>
+<tr><td>建物</td><td>敷地の輪郭と階数から、階、窓の割り付け、屋根、1階の店と看板をルールで組み立てる</td></tr>
+<tr><td>ベイク</td><td>ビルド時に 512m タイル × 層でメッシュまでベイクし、画面はカメラの周りだけを読み込んでは手放す</td></tr>
+<tr><td>描画</td><td>ブラウザの WebGPU（three.js）。影、間接光、反射、天気と季節、夜の明かり</td></tr>
+<tr><td>動き</td><td>人・車・列車をワーカーで計算し、画面は受け取って描くだけ</td></tr>
+</table>
+<p>「今どこに何があり、店は開いているか、誰がバスに乗っているか」には情報を扱う一か所だけが答え、画面と音はその答えを描き、鳴らすだけです。だから見えるもの同士も、外部の計算に渡すものと画面も食い違いません。</p>
+
+<h2>外部の計算をつなぐ</h2>
+<p>landview は外部の計算と WebSocket でやり取りします。</p>
+<ul>
+<li>landview → アダプター：シーンファイル（glTF、メッシュの種類ごとのグループと「何でできているか」）、動き（視点の中心、人・車の位置と速さ）</li>
+<li>アダプター → landview：結果レイヤー（LVX：面・線・点）と、パネルの設定・名前・凡例</li>
+</ul>
+<p>計算に使う材質の値と標準材質への対応づけはアダプターが持ちます。シミュレーターごとに材質番号やモデルが違うからです。landview-sionna はこの形式で NVIDIA Sionna RT をつないだ最初のアダプターで、同じ形式でほかのシミュレーターもつなげます。</p>
+
+<h2>動かすには</h2>
+<ul>
+<li>WebGPU が使えるブラウザ（Chrome など）とグラフィックカード</li>
+<li>AI アシスタントには、同じコンピューターの <a href="https://ollama.com">Ollama</a> とツール呼び出しに対応したモデル</li>
+<li>landview-sionna には、Python と Sionna RT を動かす GPU（Linux の NVIDIA、Mac の Metal）</li>
+</ul>
+
+<h2>リポジトリ</h2>
+<p>どちらのリポジトリも今は非公開です。共同で使いたい、研究に使いたいという方は <a href="https://github.com/landview-twin">GitHub 組織</a>からご連絡ください。</p>
+
+<h2>データとライセンス</h2>
+<ul>
+<li>地図：© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors（<a href="https://opendatacommons.org/licenses/odbl/">ODbL</a>）、<a href="https://www.vworld.kr">VWorld</a>（韓国国土交通部 空間情報オープンプラットフォーム）の建物統合情報・ベクター地図</li>
+<li>標高：<a href="https://registry.opendata.aws/terrain-tiles/">Mapzen Terrain Tiles</a>（AWS オープンデータ）</li>
+<li>材質・モデル・音・曲：<a href="https://ambientcg.com">ambientCG</a>, <a href="https://polyhaven.com">Poly Haven</a>, <a href="https://bigsoundbank.com">BigSoundBank</a>, <a href="https://kenney.nl">Kenney</a>, <a href="https://opengameart.org">OpenGameArt</a> の CC0 アセット</li>
+<li>看板の書体：SIL OFL 1.1 の書体</li>
+<li>会話の音声：合成音声（<a href="https://github.com/QwenLM/Qwen3-TTS">Qwen3-TTS</a>）</li>
+<li>看板の店名と建物名は地図データにあるものだけを使い、架空のものに実在の商標は使わない</li>
+</ul>
+</article></main>
+<footer><div class="wrap"><span>地図 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · 建物 <a href="https://www.vworld.kr">VWorld</a> · 動画は実際の画面をそのまま録画したもの</span><span class="fl"><a href="about.html">紹介</a><a href="https://github.com/landview-twin">GitHub 組織</a></span></div></footer>
+<script src="../assets/intro.js"></script></body></html>

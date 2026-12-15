@@ -6,6 +6,18 @@
 .card ul{margin:14px 0 0;padding-left:18px;color:var(--fg2);font-size:15px}
 .card ul li+li{margin-top:2px}
 
+/* 말 고르기: 지구 아이콘과 지금 말, 누르면 아래로 목록 */
+.lp{position:relative;border:0;border-radius:0;padding:0;margin:0;background:none}
+.lp summary{list-style:none;font-weight:400;display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 13px 0 11px;border-radius:18px;border:1px solid var(--line);color:var(--fg2);font-size:14px;cursor:pointer;user-select:none}
+.lp summary::-webkit-details-marker{display:none}
+.lp summary:hover,.lp[open] summary{color:var(--fg);border-color:var(--strong)}
+.lp summary svg{width:16px;height:16px}
+.lp .lpm{position:absolute;right:0;top:calc(100% + 6px);min-width:150px;padding:6px;border:1px solid var(--strong);border-radius:12px;background:var(--card);box-shadow:4px 4px 0 0 var(--strong);z-index:40}
+.lp .lpm a{display:block;padding:7px 12px;border-radius:8px;color:var(--fg2);text-decoration:none;font-size:14.5px}
+.lp .lpm a:hover{background:var(--bg2);color:var(--fg)}
+.lp .lpm a.on{color:var(--fg);font-weight:600}
+@media (max-width:760px){.lp summary span{display:none}.lp summary{width:36px;padding:0;justify-content:center}}
+
 /* 기능: 영상과 글을 한 줄에, 줄마다 영상 쪽을 바꿈 */
 .feat{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:44px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
 .feat:first-of-type{border-top:0}
@@ -36,3 +48,7 @@
 .doc th{font-weight:600;color:var(--fg)}
 .doc td{color:var(--fg2)}
 .doc .note{background:var(--bg2);border-radius:10px;padding:14px 18px;margin:18px 0}
+
+/* 말마다: 중국어·일본어는 낱말 사이 띄어쓰기가 없어 keep-all이면 문장부호에서만 줄이 바뀜. 독일어의 긴 낱말은 하이픈 */
+:lang(ja),:lang(zh-Hans){word-break:normal;line-break:strict}
+:lang(de) p,:lang(de) li,:lang(de) td{hyphens:auto}
