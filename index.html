@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>landview: 실제 동네를 실시간 3D로</title><meta name="description" content="서대문구·마포구 41.7km²를 실제 자료로 짓고 사람과 차가 살아 움직이는 실시간 3D 화면. 그 위에 Sionna RT 같은 바깥 계산을 붙일 수 있습니다.">
+<meta property="og:title" content="landview: 실제 동네를 실시간 3D로"><meta property="og:description" content="서대문구·마포구 41.7km²를 실제 자료로 짓고 사람과 차가 살아 움직이는 실시간 3D 화면. 그 위에 Sionna RT 같은 바깥 계산을 붙일 수 있습니다."><meta property="og:image" content="media/hero.jpg">
+<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/intro.css">
+<script>try{const t=localStorage.getItem('landview:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 24V14l5-3v13zM14.5 24V9l4.5-2.6V24zM20.5 24v-9l4 2.3V24z" fill="currentColor"/></svg>landview</a><nav class="links"><a href="landview.html">landview</a><a href="sionna.html">landview-sionna</a><a href="about.html">소개 문서</a></nav>
+<div class="end"><button id="theme" class="iconbtn" aria-label="테마"></button><a class="btn sm" href="https://github.com/landview-twin"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div></div></header>
+
+<main class="wrap">
+<section class="hero">
+<span class="label">landview-twin</span>
+<h1 style="margin-top:18px">실제 동네를<br><span class="soft">실시간 3D로</span></h1>
+<p class="sub">실제 지도와 건축물대장으로 지은 서대문구·마포구 위에서 사람과 차가 저마다의 하루를 삽니다. 그 위에 전파 계산 같은 바깥 계산을 붙여 결과를 도시 위에 그립니다.</p>
+<div class="facts"><span><b>41.7km²</b> 서대문구·마포구</span><span>건물 <b>4만 8천여 채</b></span><span>브라우저의 <b>WebGPU</b></span></div>
+<div class="cta"><a class="btn primary" href="landview.html">landview 둘러보기</a><a class="btn" href="sionna.html">landview-sionna</a></div>
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span>mapo3d.html</span></div><video muted loop playsinline preload="none" poster="media/hero.jpg" data-src="media/hero.mp4"></video></div>
+</section>
+
+<section class="band">
+<div class="head"><div><span class="label">저장소</span><h2>화면 하나, 계산은 여럿</h2><p class="lead">landview가 도시와 움직임을 내놓고, 어댑터가 그 위의 계산을 맡습니다.</p></div><a class="more" href="about.html">소개 문서 →</a></div>
+<div class="cards">
+<a class="card" href="landview.html"><span class="label">화면</span><h3>landview</h3><p>실제 동네를 멀리서 내려다보고, 걷고, 운전하는 실시간 3D 화면입니다.</p><ul><li>끊김 없는 화면 이동</li><li>사람마다 시나리오, 차로와 신호를 지키는 차</li><li>산책 코스, 카페, 1인칭 걷기·운전</li><li>Ollama로 말로 움직이는 AI 도우미</li></ul><span class="go">기능과 영상 →</span></a>
+<a class="card" href="sionna.html"><span class="label teal">바깥 계산</span><h3>landview-sionna</h3><p>landview에 NVIDIA Sionna RT를 붙인 전파 계산 어댑터입니다.</p><ul><li>기지국과 전파 지도, 음영 지역, 셀 경계</li><li>걷는 사람·달리는 차를 따라가는 신호</li><li>차에 반사되는 경로</li><li>말로 기지국 세우기</li></ul><span class="go">기능과 영상 →</span></a>
+</div>
+</section>
+
+<section class="band">
+<span class="label ochre">짜임</span><h2>landview를 바탕으로 여러 계산을</h2>
+<p class="lead">landview는 정해진 규격으로 세계와 움직임을 내놓고, 결과 레이어를 받아 그립니다. 시뮬레이터마다 어댑터 하나를 쓰면 같은 도시 위에 다른 계산을 올릴 수 있습니다.</p>
+<div class="flow">
+<div class="box"><b>landview</b><span>도시를 그리고 사람·차를 움직이는 화면</span></div>
+<div class="arr"><span>세계: 장면 파일(glTF)<br>움직임: 보는 가운데, 사람·차</span><i>→</i><i>←</i><span>결과: 레이어 묶음(LVX)<br>조작: 판의 설정과 할 일</span></div>
+<div class="box"><b>어댑터</b><span>Python, landview-ext 위에서 계산과 화면을 이음</span></div>
+<div class="arr"><i>⇄</i></div>
+<div class="box"><b>시뮬레이터</b><span>Sionna RT, 그리고 다른 계산</span></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>지도 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · 건물 <a href="https://www.vworld.kr">브이월드</a> · 영상은 실제 화면을 그대로 찍은 것</span><span class="fl"><a href="about.html">소개 문서</a><a href="https://github.com/landview-twin">GitHub 조직</a></span></div></footer>
+<script src="assets/intro.js"></script></body></html>
