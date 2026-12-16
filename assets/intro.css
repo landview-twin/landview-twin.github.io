@@ -52,3 +52,10 @@
 /* 말마다: 중국어·일본어는 낱말 사이 띄어쓰기가 없어 keep-all이면 문장부호에서만 줄이 바뀜. 독일어의 긴 낱말은 하이픈 */
 :lang(ja),:lang(zh-Hans){word-break:normal;line-break:strict}
 :lang(de) p,:lang(de) li,:lang(de) td{hyphens:auto}
+/* sionna 쪽 머리의 로고 */
+.logos{display:flex;align-items:center;gap:36px;margin:0 0 40px}
+.logos img{height:72px;width:auto;display:block}
+.logos .lg-dark{display:none}
+:root[data-theme=dark] .logos .lg-dark{display:block}:root[data-theme=dark] .logos .lg-light{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme]) .logos .lg-dark{display:block}:root:not([data-theme]) .logos .lg-light{display:none}}
+@media (max-width:640px){.logos{gap:24px;margin-bottom:28px}.logos img{height:52px}}
