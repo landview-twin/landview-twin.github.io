@@ -4,6 +4,8 @@
 
 ## [안 낸 것]
 
+## [1.0.1] - 2026-12-16
+
 ### 더한 것
 
 - landview-sionna 쪽 머리에 연세대학교와 6G·Cloud R&E Open Hub 로고
