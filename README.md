@@ -12,7 +12,7 @@ node build.mjs
 - 글은 `i18n/<코드>.mjs`(짜임은 `ko.mjs`와 같게: 열쇠를 더하면 여섯 파일에 같이)
 - 고른 말은 localStorage `landview:lang`. 고른 적 없으면 뿌리 쪽에서만 브라우저 말을 따르고, 없는 말이면 영어
 - 바탕 디자인은 landview 사이트의 `site.css`, 이 사이트에만 쓰는 것은 `assets/intro.css`·`intro.js`
-- 로고는 `assets/logo/`(landview-sionna 쪽 머리). 6G 로고는 글자가 흰색이라 밝은 테마에는 글자만 진하게 바꾼 `6g-light.png`를 씀
+- 로고는 `assets/logo/`(첫 화면과 landview-sionna 쪽 머리). 6G 로고는 글자가 흰색이라 밝은 테마에는 글자만 진하게 바꾼 `6g-light.png`를 씀
 
 ## 영상
 

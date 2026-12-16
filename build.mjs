@@ -48,7 +48,7 @@ const feats = (R, ids, T) => ids.map((f, i) => `<section class="feat${i % 2 ? ' 
 // ── 기능: 자리와 영상(글은 말 파일의 LV·SN에 같은 차례로) ──
 const LV = ['move', 'people', 'cars', 'course', 'cafe', 'walk', 'drive', 'agent'].map((id) => ({ id, v: 'lv-' + id }));
 const SN = ['map', 'ue', 'paths', 'chat'].map((id) => ({ id, v: 'sn-' + id }));
-/** 함께하는 곳의 로고(sionna 쪽 머리). 6G 로고는 글자가 흰색이라 밝은 테마에는 글자만 진하게 바꾼 판 */
+/** 함께하는 곳의 로고(첫 화면과 sionna 쪽 머리). 6G 로고는 글자가 흰색이라 밝은 테마에는 글자만 진하게 바꾼 판 */
 const YONSEI = { ko: '연세대학교', ja: '延世大学校', zh: '延世大学' };
 const logos = (R, k) => `<div class="logos"><img src="${R}assets/logo/yonsei.png" alt="${YONSEI[k] || 'Yonsei University'}" width="72" height="72">`
   + ['light', 'dark'].map((t) => `<img class="lg-${t}" src="${R}assets/logo/6g-${t}.png" alt="6G·Cloud R&amp;E Open Hub" width="207" height="72">`).join('') + '</div>';
@@ -69,6 +69,7 @@ for (const [k] of LANGS) {
   page(k, 'index.html', '', I.title, I.desc, `
 <main class="wrap">
 <section class="hero">
+${logos(R, k)}
 <span class="label">landview-twin</span>
 <h1 style="margin-top:18px">${I.h1[0]}<br><span class="soft">${I.h1[1]}</span></h1>
 <p class="sub">${I.sub}</p>
